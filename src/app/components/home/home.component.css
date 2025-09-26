@@ -1,0 +1,13 @@
+.home {
+  text-align: center;
+}
+
+.home h2 {
+  margin-top: 1rem;
+  margin-bottom: 0.5rem;
+}
+
+.home p {
+  margin-bottom: 1rem;
+  color: #555;
+}

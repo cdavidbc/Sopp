@@ -1,0 +1,22 @@
+header {
+  background-color: #ffffff;
+  border-bottom: 1px solid #ddd;
+  padding: 1rem;
+}
+
+.nav-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  align-items: center;
+}
+
+.nav-bar a {
+  color: #333;
+  padding: 0.5rem 0;
+}
+
+.nav-bar a.active {
+  font-weight: bold;
+  border-bottom: 2px solid #007BFF;
+}

@@ -1,0 +1,13 @@
+<div class="categories">
+  <div class="category" *ngFor="let category of categories; let i = index">
+    <img [src]="category.image" [alt]="category.name" class="category-image">
+    <h3>{{ category.name }}</h3>
+    <!-- Demonstrate ngSwitch: show different messages based on the category -->
+    <div [ngSwitch]="category.name">
+      <p *ngSwitchCase="'Camisetas'">Tenemos camisetas de manga corta y larga.</p>
+      <p *ngSwitchCase="'Pantalones'">Explora nuestros pantalones cómodos y elegantes.</p>
+      <p *ngSwitchCase="'Zapatos'">Descubre nuestra variedad de zapatos.</p>
+      <p *ngSwitchDefault>¡Nuevos productos próximamente!</p>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,8 @@
+<section class="promotions">
+  <h2>Promociones</h2>
+  <ul class="promo-list">
+    <li *ngFor="let promo of promotions" [ngClass]="{ featured: promo.featured }">
+      {{ promo.title }}
+    </li>
+  </ul>
+</section>

@@ -1,0 +1,16 @@
+<section class="cart">
+  <h2>Carrito de compras</h2>
+
+  <!-- Show a message when the cart is empty -->
+  <p *ngIf="cartItems().length === 0">Tu carrito está vacío.</p>
+
+  <!-- List items in the cart -->
+  <div *ngFor="let item of cartItems()" class="cart-item">
+    {{ item.name }} - Cantidad: {{ item.quantity }}
+  </div>
+
+  <p *ngIf="cartItems().length > 0" class="total">Total de artículos: {{ totalItems }}</p>
+
+  <!-- Button to add a dummy item just to demonstrate reactivity -->
+  <button (click)="addDummyItem()" class="add-btn">Agregar artículo de prueba</button>
+</section>

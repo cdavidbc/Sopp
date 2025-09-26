@@ -1,0 +1,21 @@
+<div class="product-list">
+  <!-- Use ngFor to iterate through products -->
+  <div
+    class="product-card"
+    *ngFor="let product of products"
+    [ngClass]="{ sale: product.sale }"
+  >
+    <a [routerLink]="['/products', product.id]">
+      <img [src]="product.image" [alt]="product.name" class="product-image" />
+    </a>
+    <h4>{{ product.name }}</h4>
+    <p>Precio: {{ product.price | currency:'COP':'symbol':'1.0-0' }}</p>
+    <p *ngIf="product.stock === 0" class="out-of-stock">Agotado</p>
+    <button
+      [ngStyle]="{ 'background-color': product.stock === 0 ? '#ccc' : '#007BFF', color: '#fff', border: 'none', padding: '0.5rem 1rem', 'border-radius': '4px' }"
+      [disabled]="product.stock === 0"
+    >
+      Agregar al carrito
+    </button>
+  </div>
+</div>

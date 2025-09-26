@@ -1,0 +1,18 @@
+<div class="product-detail" *ngIf="product; else notFound">
+  <h2>{{ product?.name }}</h2>
+  <img [src]="product?.image" [alt]="product?.name" class="detail-image" />
+  <p>Precio: {{ product?.price | currency:'COP':'symbol':'1.0-0' }}</p>
+  <p>Categoría: {{ product?.category }}</p>
+  <p *ngIf="product?.sale" class="sale-label">¡En oferta!</p>
+  <p *ngIf="product?.stock === 0" class="out-of-stock">Agotado</p>
+  <button
+    [disabled]="product?.stock === 0"
+    [ngStyle]="{ 'background-color': product?.stock === 0 ? '#ccc' : '#007BFF', color: '#fff', border: 'none', padding: '0.5rem 1rem', 'border-radius': '4px' }"
+  >
+    Agregar al carrito
+  </button>
+</div>
+
+<ng-template #notFound>
+  <p>Producto no encontrado.</p>
+</ng-template>

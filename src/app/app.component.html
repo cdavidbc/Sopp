@@ -1,0 +1,9 @@
+<!-- Root template for the application. -->
+<app-header [cartCount]="cartCount()"></app-header>
+
+<main class="content">
+  <!-- The router-outlet displays components based on the active route. -->
+  <router-outlet></router-outlet>
+</main>
+
+<app-footer></app-footer>
